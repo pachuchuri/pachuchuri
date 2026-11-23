@@ -5,7 +5,7 @@
 <br> ⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘⫘
 <br><br>
 <pre>
-  ✎ᝰ. 14 y/o
+  ✎ᝰ. 14 y/o, hobbyist of most things art
   ✎ᝰ. Self-preservation/Sexual 6 w 5
   ✎ᝰ. Whisper to interact : Often offtab.
   ✎ᝰ. Cuddle + Hide is okay!
